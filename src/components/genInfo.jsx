@@ -4,6 +4,7 @@ export function GeneralInfo({genInfo, setgenInfo}){
     
     return(
         <>
+        <div className="form-section">
 
             <legend>General Information</legend>
             <label>Name</label>
@@ -26,7 +27,7 @@ export function GeneralInfo({genInfo, setgenInfo}){
                 onChange = {(event)=>(setgenInfo({...genInfo, phone: event.target.value}))}
                 ></input>
 
-                
+                </div>
         </>
     )
 }

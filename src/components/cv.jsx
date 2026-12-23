@@ -4,7 +4,11 @@ import "../styles/cv.css"
 export function CV({genInfo, eduInfo, experience, edit}){
     return(
         <>
+        
+        <h1 className="head-title">Generated CV</h1>
         <div className="cv-container">
+
+          
             <h1>General Information</h1>
             <h2>{genInfo.name}</h2>
             <p>{genInfo.email}</p>

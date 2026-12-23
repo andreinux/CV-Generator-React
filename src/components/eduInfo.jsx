@@ -1,7 +1,7 @@
 export function EduInfo({eduInfo, seteduInfo}){
     return(
         <>
-
+     <div className="form-section">
         <legend>Educational Information</legend>
 
         <label>School</label>
@@ -21,9 +21,7 @@ export function EduInfo({eduInfo, seteduInfo}){
             value = {eduInfo.year}
             onChange = {(event)=> (seteduInfo({...eduInfo, year: event.target.value}))}
             ></input>
-
-
-            
+            </div>
         </>
     )
 }

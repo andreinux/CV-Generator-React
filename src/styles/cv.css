@@ -1,3 +1,90 @@
-div {
-    border: 1px solid black;
+
+/* Generated CV Heading */
+.head-title {
+text-align: center;
+color: #64747d;
+font-size: 18px;
+font-weight: 500;
+margin: 15px 0 25px;
+}
+
+
+
+
+
+
+/* CV Container */
+.cv-container {
+    width: 100%;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 45px 55px;
+    background: #ffffff;
+    color: #263238;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+}
+
+/* Section Headings */
+.cv-container h1 {
+    font-size: 21px;
+    color: #123047;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Names, Schools, Companies */
+.cv-container h2 {
+    font-size: 16px;
+    color: #263238;
+    margin: 8px 0;
+    font-weight: 600;
+}
+
+/* Responsibilities */
+.cv-container h3 {
+    font-size: 14px;
+    color: #54636d;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+/* Email and Phone */
+.cv-container p {
+    font-size: 14px;
+    color: #64747d;
+    margin: 6px 0;
+}
+
+/* Dividers */
+.cv-container hr {
+    border: none;
+    border-top: 1px solid #dce3e8;
+    margin: 25px 0;
+}
+
+/* Edit Button */
+.cv-container + button {
+    display: block;
+    margin: 20px auto;
+    padding: 11px 28px;
+    background-color: #123047;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cv-container + button:hover {
+    background-color: #1d4b68;
+    transform: translateY(-2px);
+}
+
+.cv-container + button:active {
+    transform: translateY(0);
 }

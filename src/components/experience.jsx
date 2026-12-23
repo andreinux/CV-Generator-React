@@ -2,6 +2,8 @@ export function Experience({experience, setexperience}){
     return(
         <>
 
+
+        <div className="form-section">
         <legend>Practical Experience</legend>
 
         <label>Company</label>
@@ -24,7 +26,7 @@ export function Experience({experience, setexperience}){
             onChange = {(event)=> (setexperience({...experience, responsibility: event.target.value}))}
             ></input>
 
-           
+           </div>
         </>
     )
 }

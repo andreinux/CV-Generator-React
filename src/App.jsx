@@ -2,6 +2,7 @@ import {GeneralInfo} from "./components/genInfo.jsx";
 import {useState} from "react";
 import {EduInfo} from "./components/eduInfo.jsx";
 import {Experience} from "./components/experience.jsx";
+import "./App.css";
 
 import {CV} from "./components/cv.jsx";
 
@@ -45,6 +46,8 @@ export default function App(){
 
   return(
     <>
+
+    <h1 className = "brand">CareerCanvas</h1>
     {showForm && (<form>
       <GeneralInfo genInfo={genInfo} setgenInfo={setgenInfo}/>
       <EduInfo eduInfo={eduInfo} seteduInfo={seteduInfo}/>
@@ -52,7 +55,7 @@ export default function App(){
 
 
       <br/>
-       <button type="submit" onClick= {handleClick}>Submit</button>
+       <button type="submit" onClick= {handleClick} className = "submit-btn">Submit</button>
     </form>)
     }
     
