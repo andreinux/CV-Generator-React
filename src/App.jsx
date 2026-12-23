@@ -8,9 +8,19 @@ import {CV} from "./components/cv.jsx";
 export default function App(){
 
 
-  const handleClick = (event) => (
-    event.preventDefault()
-  )
+  const [showCV, setShowCV] = useState(false);
+  const [showForm, setShowForm] = useState(true);
+
+  const handleClick = (event) => {
+    event.preventDefault();
+    setShowCV(true);
+    setShowForm(false);
+  }
+
+  const edit = () => {
+    setShowForm(true);
+    setShowCV(false);
+  }
 
 
   const [genInfo, setgenInfo] = useState({
@@ -35,7 +45,7 @@ export default function App(){
 
   return(
     <>
-    <form>
+    {showForm && (<form>
       <GeneralInfo genInfo={genInfo} setgenInfo={setgenInfo}/>
       <EduInfo eduInfo={eduInfo} seteduInfo={seteduInfo}/>
       <Experience experience={experience} setexperience = {setexperience}/>
@@ -43,10 +53,12 @@ export default function App(){
 
       <br/>
        <button type="submit" onClick= {handleClick}>Submit</button>
-    </form>
+    </form>)
+    }
+    
 
 
-<CV genInfo={genInfo} eduInfo={eduInfo} experience={experience}/>
+ {showCV? <CV genInfo={genInfo} eduInfo={eduInfo} experience={experience} edit={edit}/>: null} 
 
 </>
   )
