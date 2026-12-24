@@ -2,6 +2,7 @@ import {GeneralInfo} from "./components/genInfo.jsx";
 import {useState} from "react";
 import {EduInfo} from "./components/eduInfo.jsx";
 import {Experience} from "./components/experience.jsx";
+import {Home} from "./components/home.jsx";
 import "./App.css";
 
 import {CV} from "./components/cv.jsx";
@@ -10,7 +11,8 @@ export default function App(){
 
 
   const [showCV, setShowCV] = useState(false);
-  const [showForm, setShowForm] = useState(true);
+  const [showForm, setShowForm] = useState(false);
+  const [home, setHome] = useState(true);
 
   const handleClick = (event) => {
     event.preventDefault();
@@ -21,6 +23,11 @@ export default function App(){
   const edit = () => {
     setShowForm(true);
     setShowCV(false);
+  }
+
+  const onStart = ()=> {
+    setShowForm(true);
+    setHome(false);
   }
 
 
@@ -48,6 +55,8 @@ export default function App(){
     <>
 
     <h1 className = "brand">CareerCanvas</h1>
+    {home && <Home onStart={onStart}/>}
+    
     {showForm && (<form>
       <GeneralInfo genInfo={genInfo} setgenInfo={setgenInfo}/>
       <EduInfo eduInfo={eduInfo} seteduInfo={seteduInfo}/>
