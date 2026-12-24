@@ -22,7 +22,7 @@ export function Experience({experience, setexperience}){
 
               <label>Responsibilities</label>
              <input type="text"
-            value = {experience.responsisbility}
+            value = {experience.responsibility}
             onChange = {(event)=> (setexperience({...experience, responsibility: event.target.value}))}
             ></input>
 

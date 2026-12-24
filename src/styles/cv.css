@@ -22,7 +22,7 @@ margin: 15px 0 25px;
     background: #ffffff;
     color: #263238;
     font-family: Arial, sans-serif;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
     border-radius: 8px;
 }
 
@@ -34,7 +34,13 @@ margin: 15px 0 25px;
     margin-bottom: 15px;
     font-weight: 700;
 }
-
+.name {
+    font-size: 64px;
+    font-weight: 700;
+    color: #123047;
+    margin-bottom: 12px;
+    letter-spacing: -0.8px;
+}
 /* Names, Schools, Companies */
 .cv-container h2 {
     font-size: 16px;

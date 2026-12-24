@@ -9,13 +9,13 @@ export function CV({genInfo, eduInfo, experience, edit}){
         <div className="cv-container">
 
           
-            <h1>General Information</h1>
-            <h2>{genInfo.name}</h2>
+            
+            <h1 className="name">{genInfo.name}</h1>
             <p>{genInfo.email}</p>
             <p>{genInfo.phone}</p>
             <hr/>
             
-            <h1>Education Information</h1>
+            <h1>Education</h1>
             <h2>{eduInfo.school}</h2>
             <h2>{eduInfo.course}</h2>
             <h2>{eduInfo.year}</h2>
